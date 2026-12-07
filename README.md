@@ -42,7 +42,7 @@ All calculations are in Excel (`Pension_Price_by_County.xlsx`).
 Check: with no discounting, the same sum equals life expectancy at 65.
 
 ## Results
-![Pension price by county](Figure1_pension_price_chart.png)
+![Pension price by county](Price of $1_year for life at 65 (3% interest).png)
 
 | County | Life expectancy at 65 | Pension price (3%) | vs. Fresno |
 |---|---|---|---|
